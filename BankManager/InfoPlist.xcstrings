@@ -1,0 +1,15 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : { "extractionState" : "manual", "localizations" : {
+      "en" : { "stringUnit" : { "state" : "translated", "value" : "MacBanque" } },
+      "fr" : { "stringUnit" : { "state" : "translated", "value" : "MacBanque" } } } },
+    "CFBundleName" : { "extractionState" : "manual", "localizations" : {
+      "en" : { "stringUnit" : { "state" : "translated", "value" : "MacBanque" } },
+      "fr" : { "stringUnit" : { "state" : "translated", "value" : "MacBanque" } } } },
+    "Compte RealBank" : { "extractionState" : "manual", "localizations" : {
+      "en" : { "stringUnit" : { "state" : "translated", "value" : "RealBank Account" } },
+      "fr" : { "stringUnit" : { "state" : "translated", "value" : "Compte RealBank" } } } }
+  },
+  "version" : "1.0"
+}

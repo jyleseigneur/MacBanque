@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>MacBanque</title>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="#17191E"/>
+  <path d="M310 780V270L512 520L714 270V780" fill="none" stroke="#F2C94C" stroke-width="88" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M206 600H818M206 690H818" stroke="#F2C94C" stroke-width="34" stroke-linecap="round"/>
+</svg>
